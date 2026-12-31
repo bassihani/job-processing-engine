@@ -20,3 +20,6 @@ pytest tests/test_customer.py
 
 # 2. Run a single test function in a module
 pytest tests/test_job.py::test_job_starts
+
+#3. Concepts learned
+ OOPS -> Decorators(logs and retries) -> Generators -> Generators Filtering -> Generators Pipeline
