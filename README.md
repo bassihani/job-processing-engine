@@ -14,3 +14,9 @@ python-job-processing-engine/
     ├── test_job.py
     ├── test_processor.py
     └── test_job_manager.py
+
+# 1. Run an entire module (file)
+pytest tests/test_customer.py
+
+# 2. Run a single test function in a module
+pytest tests/test_job.py::test_job_starts

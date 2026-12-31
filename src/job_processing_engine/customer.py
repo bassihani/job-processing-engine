@@ -10,4 +10,3 @@ class Customer:
     
     def show_customer(self):
         print(f"id {self.id}, name {self.name}, email {self.email}, is_active {self.is_active}")
-    
